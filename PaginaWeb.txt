@@ -1,0 +1,4 @@
+PASSO 1: cd desktop
+PASSO 2: mkdir nome da pasta
+PASSO 3: cd amarelo
+PASSO 4: git init
